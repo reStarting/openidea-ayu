@@ -1,0 +1,32 @@
+id = "mi.ayu"
+name = "Ayu"
+version = "0.2.2"
+description = "Ayu (https://github.com/ayu-theme/vscode-ayu) ported to OpenIDEA: Mirage, Dark and Light, each bordered and unbordered. UI, editor scheme and terminal colours are generated from the VS Code theme files."
+authors = ["Shixin.Mi", "Ike Ku"]
+license = "MIT"
+categories = ["themes"]
+engines.openidea = "^1.0"
+
+[[contributes.themes]]
+path = "themes/ayu-mirage.theme.json"
+editor-scheme = "themes/ayu-mirage.scheme.json"
+
+[[contributes.themes]]
+path = "themes/ayu-mirage-unbordered.theme.json"
+editor-scheme = "themes/ayu-mirage-unbordered.scheme.json"
+
+[[contributes.themes]]
+path = "themes/ayu-dark.theme.json"
+editor-scheme = "themes/ayu-dark.scheme.json"
+
+[[contributes.themes]]
+path = "themes/ayu-dark-unbordered.theme.json"
+editor-scheme = "themes/ayu-dark-unbordered.scheme.json"
+
+[[contributes.themes]]
+path = "themes/ayu-light.theme.json"
+editor-scheme = "themes/ayu-light.scheme.json"
+
+[[contributes.themes]]
+path = "themes/ayu-light-unbordered.theme.json"
+editor-scheme = "themes/ayu-light-unbordered.scheme.json"
