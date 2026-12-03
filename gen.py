@@ -149,7 +149,9 @@ def manifest():
     """(id, version, contributed files) — read by regex: Python 3.10 has no tomllib."""
     text = (ROOT / "plugin.toml").read_text()
     field = lambda key: re.search(rf'^{key} = "(.+)"$', text, re.M).group(1)
-    return field("id"), field("version"), re.findall(r'^(?:path|editor-scheme) = "(.+)"$', text, re.M)
+    files = re.findall(r'^(?:path|editor-scheme) = "(.+)"$', text, re.M)
+    icon = re.search(r'^icon = "(.+)"$', text, re.M)  # top-level only: a match inside a table is wrong
+    return field("id"), field("version"), [*files, *(icon and (icon.group(1),) or ())]
 
 
 def pack(name, files):
